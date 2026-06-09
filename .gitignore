@@ -1,0 +1,9 @@
+*.html
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+.DS_Store
+*.pyc
